@@ -1,0 +1,21 @@
+Operator: Good afternoon and welcome to ACME Corporation's Q3 2026 earnings call.
+
+CEO: Revenue grew 14% year over year this quarter, driven by strong enterprise customer demand and healthy renewal activity. We saw particular strength in North America and continued expansion in our software platform.
+
+CFO: Gross margin improved to 68%, up from 64% last year, reflecting better cloud infrastructure efficiency and disciplined operating expense management.
+
+CEO: Customer demand remains strong, especially among large enterprise accounts. Our pipeline entering the fourth quarter is healthy, and retention remained above our internal target.
+
+CFO: For the next quarter, we expect revenue to grow 5-7% compared with the prior year period. We also expect operating margin to remain stable as we continue investing in product development.
+
+CEO: We are monitoring FX headwinds in EMEA and some uncertainty in smaller customer budgets. These risks are manageable, but they could create moderate pressure on reported revenue.
+
+Operator: We will now begin the question-and-answer session.
+
+Analyst: Can you discuss what is driving the strength in enterprise demand?
+
+CEO: The strength is coming from larger deployment sizes, better cross-sell activity, and increased customer interest in automation. We believe this trend can continue into the next year.
+
+Analyst: How should investors think about margins going forward?
+
+CFO: We expect margins to remain stable in the near term, with upside possible if infrastructure optimization continues ahead of plan.

@@ -1,0 +1,186 @@
+{
+  "ticker": "ACME",
+  "quarter": "Q3 2026",
+  "topics": [
+    {
+      "name": "Revenue",
+      "sentiment": "positive",
+      "sentiment_score": 0.33,
+      "summary": "Revenue grew 14% year over year this quarter, driven by strong enterprise customer demand and healthy renewal activity.",
+      "key_quotes": [
+        {
+          "speaker": "CEO",
+          "text": "Revenue grew 14% year over year this quarter, driven by strong enterprise customer demand and healthy renewal activity. We saw particular strength in North America and continued expansion in our software platform.",
+          "segment_id": "seg_002"
+        },
+        {
+          "speaker": "CFO",
+          "text": "For the next quarter, we expect revenue to grow 5-7% compared with the prior year period. We also expect operating margin to remain stable as we continue investing in product development.",
+          "segment_id": "seg_005"
+        }
+      ]
+    },
+    {
+      "name": "Demand",
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "summary": "Revenue grew 14% year over year this quarter, driven by strong enterprise customer demand and healthy renewal activity.",
+      "key_quotes": [
+        {
+          "speaker": "CEO",
+          "text": "Revenue grew 14% year over year this quarter, driven by strong enterprise customer demand and healthy renewal activity. We saw particular strength in North America and continued expansion in our software platform.",
+          "segment_id": "seg_002"
+        },
+        {
+          "speaker": "CEO",
+          "text": "Customer demand remains strong, especially among large enterprise accounts. Our pipeline entering the fourth quarter is healthy, and retention remained above our internal target.",
+          "segment_id": "seg_004"
+        }
+      ]
+    },
+    {
+      "name": "Margins",
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "summary": "Gross margin improved to 68%, up from 64% last year, reflecting better cloud infrastructure efficiency and disciplined operating expense management.",
+      "key_quotes": [
+        {
+          "speaker": "CFO",
+          "text": "For the next quarter, we expect revenue to grow 5-7% compared with the prior year period. We also expect operating margin to remain stable as we continue investing in product development.",
+          "segment_id": "seg_005"
+        },
+        {
+          "speaker": "CFO",
+          "text": "Gross margin improved to 68%, up from 64% last year, reflecting better cloud infrastructure efficiency and disciplined operating expense management.",
+          "segment_id": "seg_003"
+        }
+      ]
+    },
+    {
+      "name": "Costs",
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "summary": "Gross margin improved to 68%, up from 64% last year, reflecting better cloud infrastructure efficiency and disciplined operating expense management.",
+      "key_quotes": [
+        {
+          "speaker": "CFO",
+          "text": "Gross margin improved to 68%, up from 64% last year, reflecting better cloud infrastructure efficiency and disciplined operating expense management.",
+          "segment_id": "seg_003"
+        }
+      ]
+    },
+    {
+      "name": "Guidance",
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "summary": "For the next quarter, we expect revenue to grow 5-7% compared with the prior year period.",
+      "key_quotes": [
+        {
+          "speaker": "CFO",
+          "text": "For the next quarter, we expect revenue to grow 5-7% compared with the prior year period. We also expect operating margin to remain stable as we continue investing in product development.",
+          "segment_id": "seg_005"
+        },
+        {
+          "speaker": "CFO",
+          "text": "We expect margins to remain stable in the near term, with upside possible if infrastructure optimization continues ahead of plan.",
+          "segment_id": "seg_011"
+        }
+      ]
+    },
+    {
+      "name": "Risks",
+      "sentiment": "negative",
+      "sentiment_score": -1.0,
+      "summary": "We are monitoring FX headwinds in EMEA and some uncertainty in smaller customer budgets.",
+      "key_quotes": [
+        {
+          "speaker": "CEO",
+          "text": "We are monitoring FX headwinds in EMEA and some uncertainty in smaller customer budgets. These risks are manageable, but they could create moderate pressure on reported revenue.",
+          "segment_id": "seg_006"
+        }
+      ]
+    },
+    {
+      "name": "Q&A",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "summary": "We will now begin the question-and-answer session.",
+      "key_quotes": [
+        {
+          "speaker": "Operator",
+          "text": "We will now begin the question-and-answer session.",
+          "segment_id": "seg_007"
+        }
+      ]
+    }
+  ],
+  "forward_guidance": [
+    {
+      "horizon": "next_quarter",
+      "metric": "revenue",
+      "direction": "up",
+      "magnitude": "5-7%",
+      "speaker": "CFO",
+      "segment_id": "seg_005",
+      "text": "For the next quarter, we expect revenue to grow 5-7% compared with the prior year period. We also expect operating margin to remain stable as we continue investing in product development."
+    },
+    {
+      "horizon": "next_year",
+      "metric": "unspecified",
+      "direction": "up",
+      "magnitude": "unspecified",
+      "speaker": "CEO",
+      "segment_id": "seg_009",
+      "text": "The strength is coming from larger deployment sizes, better cross-sell activity, and increased customer interest in automation. We believe this trend can continue into the next year."
+    },
+    {
+      "horizon": "unspecified",
+      "metric": "margin",
+      "direction": "up",
+      "magnitude": "unspecified",
+      "speaker": "CFO",
+      "segment_id": "seg_011",
+      "text": "We expect margins to remain stable in the near term, with upside possible if infrastructure optimization continues ahead of plan."
+    }
+  ],
+  "risks_mentioned": [
+    {
+      "risk": "We are monitoring FX headwinds in EMEA and some uncertainty in smaller customer budgets. These risks are manageable, but they could create moderate pressure on reported revenue.",
+      "severity": "moderate",
+      "speaker": "CEO",
+      "segment_id": "seg_006"
+    }
+  ],
+  "qa_highlights": [
+    {
+      "speaker": "Analyst",
+      "text": "Can you discuss what is driving the strength in enterprise demand?",
+      "segment_id": "seg_008"
+    },
+    {
+      "speaker": "CEO",
+      "text": "The strength is coming from larger deployment sizes, better cross-sell activity, and increased customer interest in automation. We believe this trend can continue into the next year.",
+      "segment_id": "seg_009"
+    },
+    {
+      "speaker": "Analyst",
+      "text": "How should investors think about margins going forward?",
+      "segment_id": "seg_010"
+    },
+    {
+      "speaker": "CFO",
+      "text": "We expect margins to remain stable in the near term, with upside possible if infrastructure optimization continues ahead of plan.",
+      "segment_id": "seg_011"
+    }
+  ],
+  "speakers": [
+    "Analyst",
+    "CEO",
+    "CFO",
+    "Operator"
+  ],
+  "metadata": {
+    "source_file": "sample_transcript.txt",
+    "segment_count": 11
+  }
+}
